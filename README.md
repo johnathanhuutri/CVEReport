@@ -24,14 +24,14 @@ This repository documents vulnerability findings, technical analysis, and public
 ### 2025
 
 | CVE ID | Vendor |
-|---|---|---|
+|---|---|
 | [CVE-2025-67073](./2025/CVE-2025-67073/) | Tenda |
 | [CVE-2025-67074](./2025/CVE-2025-67074/) | Tenda |
 
 ### 2024
 
 | CVE ID | Vendor |
-|---|---|---|
+|---|---|
 | [CVE-2024-33365](./2024/CVE-2024-33365/) | Tenda |
 | [CVE-2024-50396](./2024/CVE-2024-50396/) | QNAP |
 | [CVE-2024-50397](./2024/CVE-2024-50397/) | QNAP |
@@ -45,7 +45,7 @@ This repository documents vulnerability findings, technical analysis, and public
 ### 2023
 
 | CVE ID | Vendor |
-|---|---|---|
+|---|---|
 | [CVE-2023-38823](./2023/CVE-2023-38823/) | Tenda |
 
 ## Disclosure References
