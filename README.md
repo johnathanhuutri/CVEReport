@@ -8,27 +8,27 @@ This repository documents vulnerability findings, technical analysis, and public
 
 | Metric | Count |
 |---|---:|
-| Assigned CVE IDs | 12 |
+| Assigned CVE IDs | 14 |
 | Research Period | 2023–2026 |
 | Vendors | Multiple |
 
 ## CVE Index
 
-### 2026
+### 2026 (2)
 
 | CVE ID | Vendor |
 |---|---|
 | [CVE-2026-22893](./2026/CVE-2026-22893/) | Vim |
 | [CVE-2026-155336](./2026/CVE-2026-155336/) | QNAP |
 
-### 2025
+### 2025 (2)
 
 | CVE ID | Vendor |
 |---|---|
 | [CVE-2025-67073](./2025/CVE-2025-67073/) | Tenda |
 | [CVE-2025-67074](./2025/CVE-2025-67074/) | Tenda |
 
-### 2024
+### 2024 (9)
 
 | CVE ID | Vendor |
 |---|---|
@@ -42,7 +42,7 @@ This repository documents vulnerability findings, technical analysis, and public
 | [CVE-2024-50402](./2024/CVE-2024-50402/) | QNAP |
 | [CVE-2024-50403](./2024/CVE-2024-50403/) | QNAP |
 
-### 2023
+### 2023 (1)
 
 | CVE ID | Vendor |
 |---|---|
