@@ -18,8 +18,8 @@ This repository documents vulnerability findings, technical analysis, and public
 
 | CVE ID | Vendor |
 |---|---|
-| [CVE-2026-155336](./2026/CVE-2026-155336/) | QNAP |
 | [CVE-2026-22893](./2026/CVE-2026-22893/) | Vim |
+| [CVE-2026-155336](./2026/CVE-2026-155336/) | QNAP |
 
 ### 2025
 
