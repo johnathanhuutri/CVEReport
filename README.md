@@ -26,28 +26,35 @@ This repository documents vulnerability findings, technical analysis, and public
 
 | CVE ID | Vendor | References |
 |---|---|---|
-| [CVE-2026-155336](./CVE-2026-155336/) | QNAP | CVE Record · Technical Report |
-| [CVE-2026-22893](./CVE-2026-22893/) | Vim | CVE Record · Technical Report |
+| [CVE-2026-155336](./2026/CVE-2026-155336/) | QNAP | CVE Record · Technical Report |
+| [CVE-2026-22893](./2026/CVE-2026-22893/) | Vim | CVE Record · Technical Report |
 
 ### 2025
 
 | CVE ID | Vendor | References |
 |---|---|---|
-| CVE-2025-67073 | Tenda | CVE Record · Vendor Advisory · Technical Report |
-| CVE-2025-67074 | Tenda | CVE Record · Vendor Advisory · Technical Report |
+| [CVE-2025-67073](./2025/CVE-2025-67073/) | Tenda | CVE Record · Vendor Advisory · Technical Report |
+| [CVE-2025-67074](./2025/CVE-2025-67074/) | Tenda | CVE Record · Vendor Advisory · Technical Report |
 
 ### 2024
 
 | CVE ID | Vendor | References |
 |---|---|---|
-| CVE-2024-50396 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50397 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50398 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50399 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50400 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50401 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50402 | QNAP | CVE Record · Technical Report |
-| CVE-2024-50403 | QNAP | CVE Record · Technical Report |
+| [CVE-2024-33365](./2024/CVE-2024-33365/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50396](./2024/CVE-2024-50396/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50397](./2024/CVE-2024-50397/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50398](./2024/CVE-2024-50398/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50399](./2024/CVE-2024-50399/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50400](./2024/CVE-2024-50400/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50401](./2024/CVE-2024-50401/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50402](./2024/CVE-2024-50402/) | QNAP | CVE Record · Technical Report |
+| [CVE-2024-50403](./2024/CVE-2024-50403/) | QNAP | CVE Record · Technical Report |
+
+### 2023
+
+| CVE ID | Vendor | References |
+|---|---|---|
+| [CVE-2023-38823](./2023/CVE-2023-38823/) | QNAP | CVE Record · Technical Report |
 
 ## Disclosure References
 
